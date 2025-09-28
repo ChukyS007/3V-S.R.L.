@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguridad 3V SRL - Servicios Empresariales</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #ff9900;
+            padding: 20px;
+            text-align: center;
+        }
+        header img {
+            max-width: 200px;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: block;
+        }
+        nav ul li a:hover {
+            background-color: #ff9900;
+            color: #333;
+        }
+        section {
+            padding: 40px;
+            margin: 20px auto;
+            max-width: 1200px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #ff9900;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 600px;
+        }
+        label {
+            margin-top: 10px;
+        }
+        input, select, textarea, button {
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #ff9900;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #e68a00;
+        }
+        #resultado {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+        }
+        .form-row {
+            display: flex;
+            gap: 15px;
+        }
+        .form-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .checkbox-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 5px;
+        }
+        .checkbox-group label {
+            display: flex;
+            align-items: center;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo Seguridad 3V SRL">
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#presupuesto">Presupuesto</a></li>
+        <li><a href="#contactos">Contactos</a></li>
+    </ul>
+</nav>
+
+<section id="inicio">
+    <h1>Bienvenido a Seguridad 3V SRL</h1>
+    <p>Seguridad 3V SRL es una empresa líder en servicios de seguridad privada, ofreciendo soluciones integrales en seguridad física, electrónica y ciberseguridad para proteger sus activos empresariales.</p>
+    <img src="guardia_exterior.png" alt="Guardia de seguridad en exterior" style="max-width: 15%; height: auto;">
+    <img src="guardia_interior.png" alt="Guardia de seguridad en interior" style="max-width: 15%; height: auto;">
+</section>
+
+<section id="servicios">
+    <h1>Servicios</h1>
+    
+    <h2>Seguridad Física</h2>
+    <p>En el corazón de la seguridad, no reside la fuerza, sino la tranquilidad. En un mundo de incertidumbre creciente, su negocio, sus eventos y sus equipos merecen una protección que no solo reacciona, sino que anticipa.
+
+Hemos redefinido la seguridad física de alto nivel, fusionando la disciplina humana con la inteligencia estratégica. Nuestro enfoque no es el patrullaje o el control de accesos, sino la creación de un entorno seguro y productivo que permite la continuidad de sus operaciones sin interrupciones.
+
+Nuestros especialistas, equipados con una formación integral que abarca desde la evaluación de riesgos dinámicos hasta la gestión de crisis y el apoyo vital avanzado, actúan como un componente clave de su estrategia de resiliencia. No somos una barrera, somos un habilitador.
+
+Permítanos ser el socio que le da la confianza para concentrarse en lo que mejor sabe hacer: hacer crecer su negocio.</p>
+    
+    <h2>Seguridad Electrónica</h2>
+    <p>En la era digital, la seguridad no es una barrera estática; es un ecosistema inteligente que aprende y se adapta a sus necesidades.
+
+Nuestra visión es ir más allá del equipo para ofrecerle una seguridad unificada y proactiva que le dé el control total, sin importar dónde se encuentre. Integramos estratégicamente tecnología de punta —desde la detección predictiva de intrusos hasta el monitoreo remoto en tiempo real— en una única plataforma intuitiva.
+
+El resultado es una tranquilidad tangible, sabiendo que sus activos, su equipo y sus instalaciones están protegidos por una red que detecta, previene y le notifica al instante. Le empoderamos con el control en la palma de su mano, permitiéndole gestionar y monitorear su entorno desde una sola aplicación.
+
+Esto no es solo seguridad; es la inteligencia que protege su futuro.</p>
+    
+    <h2>Ciberseguridad</h2>
+    <p>En el panorama digital actual, la ciberseguridad no es un gasto, sino la infraestructura fundamental de su crecimiento.
+
+Protegemos lo que realmente importa: la confianza de sus clientes, la continuidad de sus operaciones y la integridad de su reputación. Transformamos las amenazas digitales en ventajas competitivas, asegurando que sus datos y activos permanezcan inexpugnables.
+
+Nuestra visión es ir más allá de la defensa perimetral. A través de un enfoque proactivo, combinamos la gestión estratégica del riesgo con la tecnología más avanzada. Esto incluye desde el análisis de vulnerabilidades predictivo hasta la inteligencia en amenazas en tiempo real y la capacitación de su equipo para que sean su primera línea de defensa.
+
+Con un enfoque holístico en la resiliencia digital, le permitimos innovar con confianza y operar sin interrupciones.
+
+Esto no es solo protección; es la seguridad que impulsa su negocio hacia el futuro.</p>
+</section>
+
+<section id="nosotros">
+    <h1>Nosotros</h1>
+    <p>En el sector de la seguridad, la experiencia es la base, pero el enfoque es lo que marca la diferencia.
+
+En Seguridad 3V SRL, no ofrecemos un servicio estandarizado, sino una asociación estratégica para la protección de su negocio. Nuestro equipo, con décadas de experiencia acumulada en la industria, no solo conoce las amenazas, sino que diseña soluciones de seguridad que se adaptan con precisión a su entorno y sus desafíos únicos.
+
+Fusionamos la experiencia probada de nuestros profesionales con una visión moderna de la seguridad. Nos enfocamos en la innovación dirigida a resultados, asegurando que cada sistema y cada plan de acción no solo proteja sus activos, sino que también optimice sus operaciones y le brinde la tranquilidad que necesita para concentrarse en su crecimiento.
+
+Somos la experiencia que inspira confianza, impulsada por un enfoque que garantiza la protección de su futuro.</p>
+</section>
+
+<section id="presupuesto">
+    <h1>Presupuesto</h1>
+    <p>Utilice esta herramienta para obtener un presupuesto estimado de nuestros servicios. Ingrese los detalles requeridos y calcule el costo aproximado.</p>
+    
+    <form id="form-presupuesto" method="post" name="Cotización">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="nombre">Nombre y Apellido:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="@" required>
+            </div>
+        </div>
+        
+        <div class="form-row">
+            <div class="form-group">
+                <label for="telefono">Teléfono:</label>
+                <input type="text" id="telefono" name="telefono" placeholder="Teléfono" required>
+            </div>
+            <div class="form-group">
+                <label for="direccion">Dirección:</label>
+                <input type="text" id="direccion" name="direccion">
+            </div>
+        </div>
+        
+        <div class="form-row">
+            <div class="form-group">
+                <label for="servicio">Servicio:</label>
+                <select id="servicio" name="servicio">
+                    <option value="CASA">CASA</option>
+                    <option value="COMERCIO">COMERCIO</option>
+                    <option value="COUNTRY">COUNTRY</option>
+                    <option value="EDIFICIO">EDIFICIO</option>
+                    <option value="SERVICIO VIP">SERVICIO VIP</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Categoría:</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="categoria[]" value="Estándar"> Estándar</label>
+                    <label><input type="checkbox" name="categoria[]" value="Premium"> Premium</label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="detalles">Detalles:</label>
+            <textarea id="detalles" name="detalles" rows="4"></textarea>
+        </div>
+        
+        <button type="button" onclick="enviarCotizacion()">ENVIAR SOLICITUD</button>
+    </form>
+    <p id="resultado"></p>
+</section>
+
+<section id="contactos">
+    <h1>Contactos</h1>
+    <p>Estamos disponibles para atender sus consultas. Contáctenos a través de los siguientes medios:</p>
+    <ul>
+        <li>Teléfono: +54 342 - 516-7926</li>
+        <li>Email: 3vsrlservicios@gmail.com</li>
+        <li>Dirección: Hipólito Yrigoyen 687 localidad de ricardone, Santa fe, Argentina</li>
+        <li>WhatsApp: +54 342 - 516-7926</li>
+        <li>Redes Sociales: Síganos en LinkedIn (@seguridad3vsrl) y Facebook (facebook.com/seguridad3vsrl)</li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2025 Seguridad 3V SRL. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+    function enviarCotizacion() {
+        // Validación básica
+        const nombre = document.getElementById('nombre').value;
+        const email = document.getElementById('email').value;
+        const telefono = document.getElementById('telefono').value;
+        
+        if (!nombre || !email || !telefono) {
+            document.getElementById('resultado').innerText = 'Por favor complete los campos obligatorios: Nombre, Email y Teléfono.';
+            document.getElementById('resultado').style.color = 'red';
+            return;
+        }
+        
+        // Simulación de envío exitoso
+        document.getElementById('resultado').innerText = '¡Solicitud enviada con éxito! Nos contactaremos a la brevedad.';
+        document.getElementById('resultado').style.color = 'green';
+        
+        // Aquí iría el código para enviar realmente el formulario
+        // Por ejemplo: document.getElementById('form-presupuesto').submit();
+    }
+</script>
+
+</body>
+</html>
